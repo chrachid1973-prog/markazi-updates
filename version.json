@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "notes": {
-    "ar": "تذكير الحصص بواتساب، استعمال الزمن، بطاقات التلاميذ، حذف أسهل.",
-    "fr": "Rappels WhatsApp, emploi du temps, cartes élèves."
+    "ar": "جديد: حالة الأداء لكل تلميذ في الأفواج وعند الأساتذة، معاينة الطباعة، بطاقات 8 في الصفحة مع صورة التلميذ، وتحديث تلقائي.",
+    "fr": "Nouveau : statut de paiement des élèves dans les groupes et chez les enseignants, aperçu avant impression, cartes 8 par page avec photo, mise à jour automatique."
   },
-  "windows": "https://github.com/chrachid1973-prog/markazi-updates/releases/download/v1.2.0/Markazi-Setup-1.2.0.exe"
+  "windows": "https://github.com/chrachid1973-prog/markazi-updates/releases/download/v1.3.0/Markazi-Setup-1.3.0.exe"
 }
